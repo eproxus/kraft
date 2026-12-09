@@ -1,5 +1,5 @@
 [tools]
-erlang = "29.1.2"
+erlang = "29.1.3"
 rebar = "3.28.0"
 
 [tasks.changelog]
